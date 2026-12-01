@@ -66,7 +66,7 @@ h1, h2, h3 {
 
 .signature { gap: 8px; font: 600 18px/1 var(--heading); letter-spacing: -.045em; }
 .signature img { width: 30px; height: 30px; object-fit: contain; }
-.signature span span, .header-link, .footer { color: var(--muted); }
+.signature span span, .header-link { color: var(--muted); }
 .header-link { gap: 6px; font-size: 12px; }
 .header-link .icon { width: 15px; height: 15px; color: var(--accent); }
 .header-link:hover { color: var(--text); }
@@ -214,7 +214,22 @@ h1 em { color: var(--accent); font-style: normal; }
 }
 
 .offer .button:hover { background: linear-gradient(115deg, #6256e6, #8050cd); }
-.footer { padding-block: 24px; text-align: center; font-size: 12px; }
+.footer { padding-block: clamp(32px, 6vw, 56px); }
+
+.footer-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 17px;
+  min-height: 52px;
+}
+
+.footer-logos a { display: grid; place-items: center; min-width: 44px; min-height: 44px; }
+.footer-logos img { display: block; height: auto; }
+.footer-scarpini { width: 34px; }
+.footer-ambare { width: 97px; }
+.footer-partnership { color: var(--muted); font-size: 15px; line-height: 1; }
+
 
 @media (min-width: 700px) {
   .wrap { width: min(1000px, calc(100% - 72px)); }
