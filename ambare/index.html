@@ -19,21 +19,28 @@
   <link rel="stylesheet" href="/ambare/proposta.css">
 </head>
 <body>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-brand" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7l10-5Zm-10 10 10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="icon-site" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18m-14-2.5h.01m3 0h.01"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="icon-down" viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+  </svg>
   <header class="wrap header">
     <a class="signature" href="/" aria-label="Scarpini Design, início">
       <img src="/assets/logo-white.png" alt="" width="34" height="34">
       <span>scarpini <span>design</span></span>
     </a>
-    <a class="header-link" href="#investimento">Investimento <span aria-hidden="true">↘</span></a>
+    <a class="header-link" href="#investimento">Investimento <svg class="icon" aria-hidden="true"><use href="#icon-down"/></svg></a>
   </header>
 
   <main class="wrap">
     <section class="hero" aria-labelledby="titulo">
-      <div>
+      <div class="hero-copy">
         <p class="eyebrow">Proposta comercial · Ambarê</p>
         <h1 id="titulo">Bora colocar a <em>Ambarê</em> no ar?</h1>
         <p class="intro">Vocês já têm uma marca que curtiram. Eu preparo a logo para o dia a dia e crio um site pra apresentar o trabalho de vocês e receber novos contatos.</p>
-        <a class="button" href="#entregas">Ver o que está incluso <span aria-hidden="true">↓</span></a>
+        <a class="button" href="#entregas">Ver o que está incluso <svg class="icon" aria-hidden="true"><use href="#icon-down"/></svg></a>
       </div>
       <figure class="brand-board">
         <div class="brand-primary">
@@ -49,22 +56,22 @@
     </section>
 
     <section class="scope" id="entregas" aria-labelledby="escopo">
-      <h2 id="escopo">O que eu vou fazer</h2>
+      <h2 id="escopo">O que está incluso</h2>
       <div class="deliverables">
         <article>
-          <h3>Logo e materiais da marca</h3>
+          <div class="deliverable-heading"><span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#icon-brand"/></svg></span><h3>Logo e materiais da marca</h3></div>
           <ul>
-            <li>Vetorização da logo que vocês já escolheram.</li>
-            <li>Avatares prontos para a foto de perfil do Instagram.</li>
-            <li>Miniapresentação da marca com dois mockups mostrando a logo em uso.</li>
+            <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg></span><span>Vetorização da logo que vocês já escolheram.</span></li>
+            <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg></span><span>Avatares prontos para a foto de perfil do Instagram.</span></li>
+            <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg></span><span>Miniapresentação da marca com dois mockups mostrando a logo em uso.</span></li>
           </ul>
         </article>
         <article>
-          <h3>Site da Ambarê</h3>
+          <div class="deliverable-heading"><span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#icon-site"/></svg></span><h3>Site da Ambarê</h3></div>
           <ul>
-            <li>Site responsivo pra apresentar a Ambarê e seus serviços.</li>
-            <li>Seção de cases, com projetos que a gente pode selecionar juntos.</li>
-            <li>Canal de contato para receber pedidos de orçamento.</li>
+            <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg></span><span>Site responsivo pra apresentar a Ambarê e seus serviços.</span></li>
+            <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg></span><span>Seção de cases, com projetos que a gente pode selecionar juntos.</span></li>
+            <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg></span><span>Canal de contato para receber pedidos de orçamento.</span></li>
           </ul>
         </article>
       </div>
@@ -76,7 +83,7 @@
         <p class="price"><span>R$</span> 400<small>,00</small></p>
         <p class="split">Se dividir a conta, fica R$ 200 pra cada 😄</p>
       </div>
-      <a class="button" href="/#contato">Bora conversar? <span aria-hidden="true">↗</span></a>
+      <a class="button" href="/#contato">Bora conversar? <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
     </section>
   </main>
 
